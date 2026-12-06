@@ -8,6 +8,10 @@ Inspired by the sunset palette of Grand Theft Auto VI (GTA VI).
 
 <img src="screenshots/cover.png" alt="Miami Sunset with Dark mode at the top left and Light mode at the bottom right" width="100%">
 
+<p align="center">
+  <a href="https://community.obsidian.md/themes/miami-sunset-inspired-by-gta-vi"><img src="https://img.shields.io/badge/View%20on%20Obsidian%20Community-6C3EE3?style=for-the-badge&amp;logo=obsidian&amp;logoColor=white" alt="View on Obsidian Community"></a>
+</p>
+
 [Full-size Dark preview](screenshots/dark.png) · [Full-size Light preview](screenshots/light.png)
 
 ## Install
