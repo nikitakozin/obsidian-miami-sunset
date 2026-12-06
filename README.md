@@ -6,9 +6,9 @@ Inspired by the sunset palette of Grand Theft Auto VI (GTA VI).
 
 **Light** pairs an aqua-to-gold window bar with warm paper and a touch of pink. **Dark** brings plum shadows and peach accents to the same layout. In both modes, the active tab and the note header share a color.
 
-![Miami Sunset in dark mode](screenshots/dark.png)
+![Miami Sunset with Dark mode at the top left and Light mode at the bottom right](screenshot.png)
 
-![Miami Sunset in light mode](screenshots/light.png)
+[Full-size Dark preview](screenshots/dark.png) · [Full-size Light preview](screenshots/light.png)
 
 ## Install
 
